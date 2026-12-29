@@ -1,11 +1,10 @@
-FROM python:3-alpine AS api
+FROM python:3.13-alpine AS api
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONIOENCODING=UTF-8 \
     FLASK_APP=/api.py \
     FLASK_RUN_HOST=0.0.0.0 \
     FLASK_RUN_PORT=8080 \
-    WERKZEUG_RUN_MAIN=true \
     MANIFEST_FILE_PATH=/manifest.json \
     LOG_LEVEL=info \
     PAGE_SIZE=27 \
