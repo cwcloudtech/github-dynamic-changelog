@@ -14,7 +14,8 @@ check:
   tags:
     - mirror
 
-api_x86:
+# Disabled: there is no runner with the tag github-changelog any more. Remove the leading dot to enable the job again.
+.api_x86:
   stage: deliver
   script:
     - setsid ./ci/docker-deliver.sh "x86" "github-dynamic-changelog" "4.4"
@@ -47,7 +48,8 @@ api_x86:
   tags:
     - buildarm
 
-deploy:
+# Disabled: there is no runner with the tag github-changelog any more. Remove the leading dot to enable the job again.
+.deploy:
   stage: deploy
   script:
     - setsid ./ci/deploy.sh
