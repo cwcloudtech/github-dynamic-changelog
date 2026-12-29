@@ -30,7 +30,8 @@ api_x86:
   tags:
     - github-changelog
 
-api_arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.api_arm:
   stage: deliver
   script:
     - setsid ./ci/docker-deliver.sh "arm" "github-dynamic-changelog" "4.4"
