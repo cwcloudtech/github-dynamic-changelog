@@ -23,7 +23,7 @@ check:
     refs:
       - /^(main.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - api/*
       - ci/docker-deliver.sh
       - docker-compose-build-x86.yml
@@ -40,7 +40,7 @@ check:
     refs:
       - /^(main.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - api/*
       - ci/docker-deliver.sh
       - docker-compose-build-arm.yml
@@ -57,7 +57,7 @@ check:
     refs:
       - /^(main.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - api.py
       - requirements.txt
       - ci/deploy.sh
