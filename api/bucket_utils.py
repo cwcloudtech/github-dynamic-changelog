@@ -1,4 +1,3 @@
-import imp
 import json
 
 from os import remove
