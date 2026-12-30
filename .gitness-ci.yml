@@ -1,18 +1,6 @@
 stages:
-  - check
   - deliver
   - deploy
-
-# The mirror rules of Gitness wait for a green pipeline before they push to the other repositories: without any
-# job, nothing would be mirrored.
-check:
-  stage: check
-  script:
-    - test -s README.md
-  only:
-    - /^(main.*)$/
-  tags:
-    - mirror
 
 # Disabled: there is no runner with the tag github-changelog any more. Remove the leading dot to enable the job again.
 .api_x86:
